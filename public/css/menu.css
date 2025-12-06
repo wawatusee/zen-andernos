@@ -1,0 +1,144 @@
+  /*MENUS*/
+  /**********************/
+  /*Liste déroulante Langues*/
+  /* Style pour la liste déroulante */
+  .menulangues {
+    display: flex;
+    justify-content: end;
+    margin-right: 0.5em;
+  }
+
+  select#lang {
+    padding: 1.5px;
+    border: none;
+    font-size: 0.8em;
+
+    color: var(--main-dark-color);
+    /* Couleur du texte */
+    margin-bottom: 2px;
+    margin-left: 2px;
+  }
+
+  /* Style pour les options de la liste déroulante */
+  select#lang option {
+    border: none;
+    color: var(--main-dark-color);
+    /* Couleur du texte */
+  }
+
+  /* Style pour le bouton de soumission (peut être personnalisé selon vos besoins) */
+  input[type="submit"] {
+    padding: 10px 20px;
+    /*color: #fff;
+    /* Couleur du texte blanc */
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  /*Fin liste déroulante langues*/
+  /**********************/
+  
+/* MENUS */
+/**********************/
+
+/* Navigation principale (desktop par défaut) */
+.responsiveMenu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 0 20px;
+  box-sizing: border-box;
+  margin-top: 5px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.responsiveMenu a {
+  color: var(--color-white);
+  background-color: var(--grey-clear-color);
+  text-align: center;
+  padding: 2px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin: 0.2em 15px;
+  font-size: 1.4em;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover seulement si périphérique le permet */
+@media (hover: hover) {
+  .responsiveMenu a:hover {
+    background-color: var(--color-muted);
+    color: var(--color-text);
+  }
+}
+
+/* Lien actif */
+.responsiveMenu a.active {
+  color: var(--color-accent);
+  font-weight: bold;
+}
+
+/* Icône du menu burger (base desktop = cachée) */
+.responsiveMenu .icon {
+  display: none;
+  font-size: 1.5em;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: var(--main-dark-color);
+}
+
+/* Hover de l’icône */
+@media (hover: hover) {
+  .responsiveMenu .icon:hover {
+    background-color: var(--main-dark-color);
+    color: var(--secondary-blue-color);
+  }
+}
+
+/**********************/
+/* Mode responsive */
+/**********************/
+@media screen and (max-width: 600px) {
+  .responsiveMenu {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 1rem;
+  }
+
+  .responsiveMenu a {
+    color: var(--main-dark-color);
+    display: none;
+    width: 100%;
+    text-align: center;
+    background: none;
+  }
+
+  .responsiveMenu.responsive a {
+    display: block;
+    animation: fadeIn 0.25s ease;
+  }
+
+  .responsiveMenu .icon {
+    background-color: var(--grey-clear-color);
+    color: var(--main-clear-color);
+    padding: 10px 15px;
+    border-radius: 15%;
+    text-align: right;
+    display: block;
+    /* margin-left: auto;  👈 tu peux décommenter quand tu veux la pousser à droite */
+  }
+}
+
+/**********************/
+/* Section information (autre composant) */
+/**********************/
+.information {
+  padding: var(--content-padding);
+  background-color: var(--main-clear-color);
+}
+
+/**********************/
+/* Fin des menus */
+/**********************/

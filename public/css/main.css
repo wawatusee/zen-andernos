@@ -1,0 +1,48 @@
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center; /* centre horizontalement le container */
+  padding: 2rem 1rem;      /* légère respiration globale */
+}
+
+main > .container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;              /* espace zen entre les éléments */
+}
+
+
+
+
+/*Liens dans la page contacts*/
+.navfooterbloc a:hover {
+  text-decoration: underline;
+  color: var(--secondary-blue-color);
+}
+
+/*Particular communications link*/
+.contacts-maillink::before {
+  content: url('/public/img/deco/icons8-mail-30.png');
+  position: relative;
+  top: 10px;
+  left: -10px;
+}
+
+.contacts-phonelink::before {
+  content: url('/public/img/deco/icons8-phone-30.png');
+  position: relative;
+  top: 10px;
+  left: -10px;
+  bottom: 0;
+}
+
+.contacts-whatsapplink::before {
+  content: url('/public/img/deco/icons8-whatsapp-30.png');
+  position: relative;
+  top: 10px;
+  left: -10px;
+}

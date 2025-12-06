@@ -1,0 +1,55 @@
+{
+	"Main_menu": [
+				{
+			"page": "home",
+			"titre": {
+				"fr": "Accueil",
+				"en": "Home"
+			}
+		},
+		{
+			"page": "activity",
+			"titre": {
+				"fr": "Activités",
+				"en": "Activities"
+			}
+		},
+		{
+			"page": "contact",
+			"titre": {
+				"fr": "Contact",
+				"en": "Contact"
+			}
+		}
+	],
+	"external_links": [
+		{
+			"page": "https://www.zen-azi.org/fr",
+			"titre": "AZI"
+		},
+		{
+			"page": "https://zennavarra.blogspot.com/",
+			"titre": "Dojo Zen Pamplona"
+		},
+		{
+			"page": "https://dojo-zen-anglet.over-blog.com/",
+			"titre": "Dojo Zen Pays-Basque"
+		},
+		{
+			"page": "https://dojozendepau.com/",
+			"titre": "Dojo Zen de Pau"
+		},
+		{
+			"page": "https://www.zensadirac.com/",
+			"titre": "Dojo Zen Sadirac"
+		},
+		{
+			"page": "https://abzen.eu/",
+			"titre": "ABZE"
+		},
+		{
+			"page": "https://ateliermaitry.fr/",
+			"titre": "Maitry Yoga"
+		}
+	]
+}

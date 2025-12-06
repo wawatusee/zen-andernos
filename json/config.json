@@ -1,0 +1,11 @@
+{
+	"singlepage":false,
+	"titleWebsite":["Association", "Zen Andernos","Terra-natal"],
+	"repImg":"img/content",
+	"repImgDeco":"img/deco",
+	"repJson":"../json/",
+	"langs":[
+		{"fr":"Français"},
+		{"en":"Anglais"}								
+	]
+}
